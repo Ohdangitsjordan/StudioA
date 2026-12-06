@@ -11,3 +11,7 @@ videos/*/audio/
 *.wav
 *.mp4
 *.mov
+
+# .claude/skills is a link to .agents/skills (see scripts/setup-skills.ts).
+# Git tracks the real files in .agents/skills only.
+/.claude/skills
