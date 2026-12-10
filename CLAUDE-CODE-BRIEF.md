@@ -125,3 +125,11 @@ Start now with section 0: interview me, then propose the phase 1 plan.
 - Shorts: Remotion renders proper vertical (1080x1920) versions; components must support both 16:9 and 9:16 layouts.
 - GPU unknown: check in phase 1 (affects Whisper speed only).
 - Installs: Claude runs the commands, Jordan approves each one.
+
+## 11. Decisions before production (2026-12-09)
+- Voice first: the script (narration + separate [VISUAL: ...] notes) is locked, then Jordan records, then /timing, then /scenes. Changing a line after recording = re-record that line and re-run /timing.
+- Each video folder gets a status.md checklist; skills tick their step and refuse to skip an unapproved gate (build in phase 4).
+- Mic: a standalone mic if Jordan finds it (USB plugs straight in; an XLR mic needs an audio interface), phone as backup. Recording tips in docs cover both.
+- Remotion -> Resolve: render in chunks of about 3 scenes per clip, so Jordan can still cut and rearrange in Resolve. Test chunked renders (and Remotion's OpenTimelineIO export) on a short sample in phase 6.
+- Channel kit (fixed logo/end card/signature font): decide after video 1.
+- Phase 5 components: Claude proposes the starter set based on what Bre-X needs (likely map, photo pan, counter, chart, headline, quote, timeline, title card) and shows a still of each.
