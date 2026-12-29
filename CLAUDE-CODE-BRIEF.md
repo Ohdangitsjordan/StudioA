@@ -133,3 +133,12 @@ Start now with section 0: interview me, then propose the phase 1 plan.
 - Remotion -> Resolve: render in chunks of about 3 scenes per clip, so Jordan can still cut and rearrange in Resolve. Test chunked renders (and Remotion's OpenTimelineIO export) on a short sample in phase 6.
 - Channel kit (fixed logo/end card/signature font): decide after video 1.
 - Phase 5 components: Claude proposes the starter set based on what Bre-X needs (likely map, photo pan, counter, chart, headline, quote, timeline, title card) and shows a still of each.
+
+## 12. Change of plan (2026-12-29) - overrides earlier sections where they differ
+- First video is the Avro Arrow, not Bre-X. Aim for 3-5 minutes. Whether the channel stays on aviation is decided after it.
+- Voice: free AI voice, Kokoro "am_michael" (Apache 2.0). Jordan's own voice can replace it later. This replaces "No AI voices" in section 2.
+- Every video asks "who paid for it?": costs, who gained, who lost. Can weave several stories together.
+- Order: research -> fact-check -> script -> detailed shot list (approved) -> voice -> timing -> scenes -> Resolve.
+- Output: one long horizontal video plus 2-3 vertical shorts (30-60s). Sources go in the description and on a short end card.
+- Phases 3 and 4 (guides, skills) wait until after this video. Build only the components it needs.
+- Style must be our own: mix at least three references, mostly from outside YouTube, and never copy a shot.
