@@ -5,7 +5,8 @@
 - [x] Research drafted
 - [ ] Jordan fact-checks research.md
 - [x] Style test pictures made
-- [ ] Jordan picks a look, then style-brief.md is approved
+- [x] Style brief approved: three looks, each with a meaning
+- [x] Script drafted, with a teaser for the Avrocar video
 - [ ] Title and script approved
 - [ ] Shot list approved
 - [ ] Voice generated and timed

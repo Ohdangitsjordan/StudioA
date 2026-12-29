@@ -1,6 +1,6 @@
 # Avro Arrow: style brief
 
-**Status: DRAFT. Not approved by Jordan yet. No scenes until it is.**
+**Status: APPROVED by Jordan (2026-12-29).**
 
 ## The idea
 Three looks, and each one means something. The look tells the viewer which part of the
