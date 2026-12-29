@@ -7,8 +7,11 @@
 - [x] Style test pictures made
 - [x] Style brief approved: three looks, each with a meaning
 - [x] Script drafted, with a teaser for the Avrocar video
-- [ ] Title and script approved
+- [x] Title and script approved
+- [x] Thumbnail draft made
+- [x] Voice generated (3:53)
+- [x] Shot list drafted
 - [ ] Shot list approved
-- [ ] Voice generated and timed
+- [ ] Words timed exactly
 - [ ] Scenes built, stills approved
 - [ ] Exported, edited in Resolve, posted

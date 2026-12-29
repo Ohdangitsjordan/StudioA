@@ -74,6 +74,11 @@ included. Don't use the $1.1B figure: nobody explains what it covers.
 - Top speed about Mach 1.9 to 1.98, depending on how it was measured. [ONE: S2] Don't say Mach 2.
 - What survives: No. 206's nose, plus wing parts and an engine. [OK: S1, S3, S4]
 
+## Smaller checks
+- The shortest route for a Soviet air attack on North America was over the Arctic. [OK: S12, search snippets]
+- Avro staff reportedly invested too, so don't say "every dollar" came from taxpayers. [CHECK]
+- Mach 1.9 is the safe number for top speed. [ONE: S2]
+
 ## What Canada bought instead
 - American Bomarc missiles, which needed nuclear warheads to be useful. [ONE: S3]
 - 66 American Voodoo fighters in 1961. [OK that Voodoos were bought: S2, S3; CHECK the 66]
@@ -114,3 +119,4 @@ We can weave all three: money is the spine, the order is the mystery, NASA is th
 - S9: Legion Magazine, "Face to Face on the Avro Arrow": https://legionmagazine.com/face-to-face-on-the-avro-arrow/
 - S10: Dominion Review (argues one side): https://dominionreview.ca/?p=139210
 - S11: Wikipedia, Avrocar: https://en.wikipedia.org/wiki/Avro_Canada_VZ-9_Avrocar
+- S12: Canadian Encyclopedia, DEW Line (search snippet): https://thecanadianencyclopedia.ca/en/article/distant-early-warning-radar-line-dew-line

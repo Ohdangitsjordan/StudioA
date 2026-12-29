@@ -20,6 +20,7 @@
     "@types/react": "19.3.0",
     "@types/web": "0.0.166",
     "eslint": "10.15.0",
+    "kokoro-js": "1.2.1",
     "prettier": "3.8.1",
     "typescript": "5.9.3",
     "vitest": "5.1.2"
@@ -32,7 +33,8 @@
     "test": "vitest run",
     "validate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/validate-scenes.ts",
     "backup": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/backup-media.ps1",
-    "postinstall": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/setup-skills.ts"
+    "postinstall": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/setup-skills.ts",
+    "voice": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/make-voice.ts"
   },
   "allowScripts": {
     "esbuild": false

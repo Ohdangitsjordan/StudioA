@@ -1,20 +1,20 @@
 # Avro Arrow: titles and script
 
-**Status: DRAFT. Not approved. Don't record or build scenes until the facts are checked.**
+**Status: script, title 1 and thumbnail 2 APPROVED by Jordan (2026-12-29). Jordan still needs to fact-check before we publish.**
 
 Lines starting with > are spoken. Numbers are written the way the AI voice should say them.
 S1, S2 and so on are the sources in research.md.
 
 ## Titles
-1. **The $300 Million Jet Sold for 6.5¢ a Pound** (my pick)
+1. **The $300 Million Jet Sold for 6.5¢ a Pound** (CHOSEN)
 2. Canada Built a Supersonic Jet, Then Cut It to Pieces
 3. Who Ordered Canada's Best Jet Destroyed?
 4. The Jet Canada Paid For and Then Erased
 5. They Fired Him. Then He Helped Reach the Moon.
 
 ## Thumbnails
-1. The Arrow in the 1950s print look, with a price tag: "6.5¢ / LB" (my pick)
-2. The pencil drawing, half rubbed out: "ERASED"
+1. The Arrow in the 1950s print look, with a price tag: "6.5¢ / LB"
+2. The pencil drawing, half rubbed out: "ERASED" (CHOSEN)
 3. The Arrow cut in two: "WHO DID THIS?"
 
 ---
@@ -39,7 +39,7 @@ Sources: S1, S2, S7, S8, S9
 
 > So a company near Toronto, called Avro, was asked to build something that could stop them. Thousands of people went to work on it.
 
-Sources: S2, S3. CHECK: add a source for the polar route.
+Sources: S2, S3, S12
 
 ## 3. The machine (Control room)
 [VISUAL: The poster Arrow's edges turn into green radar lines. Sweep starts. Labels appear one by one.]
@@ -62,13 +62,13 @@ Sources: S2, S3
 ## 5. The bill (Drafting table)
 [VISUAL: Back to the desk. Price card. Cost per plane goes from about $2 million to about $3.5 million. The stamp "BUYERS: 0" lands in red.]
 
-> Meanwhile, the bill kept growing. By one count, the price of each plane went from about two million dollars to three and a half. No other country had agreed to buy it. Every dollar came from Canadian taxpayers.
+> Meanwhile, the bill kept growing. By one count, the price of each plane went from about two million dollars to three and a half. No other country had agreed to buy it. So the bill stayed in Canada.
 
 [VISUAL: Two folders side by side: "COST" and "THREAT".]
 
 > Historians still argue about what killed it. Some say it was the cost. Others say the military had decided that bombers were no longer the main threat.
 
-Sources: S1, S3, S4, S5. CHECK: "every dollar came from taxpayers"
+Sources: S1, S3, S4, S5
 
 ## 6. Black Friday (1950s print)
 [VISUAL: Calendar page, "FRIDAY 20 FEBRUARY 1959". A loudspeaker shape. Worker shapes turn red and vanish in rows.]
