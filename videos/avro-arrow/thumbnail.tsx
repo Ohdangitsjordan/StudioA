@@ -3,6 +3,9 @@
 import { AbsoluteFill, Composition, registerRoot } from "remotion";
 import { DETAILS, PLANE } from "./arrow-drawing.ts";
 
+// Maple leaf, centred on 0,0 and about 4000 units tall.
+const LEAF = "M-90,2030l45-863a95,95 0 0 0-111-98l-859,151 116-320a65,65 0 0 0-20-73l-941-762 212-99a65,65 0 0 0 34-79l-186-572 542,115a65,65 0 0 0 73-38l105-247 423,454a65,65 0 0 0 111-57l-204-1052 327,189a65,65 0 0 0 91-27l332-652 332,652a65,65 0 0 0 91,27l327-189-204,1052a65,65 0 0 0 111,57l423-454 105,247a65,65 0 0 0 73,38l542-115-186,572a65,65 0 0 0 34,79l212,99-941,762a65,65 0 0 0-20,73l116,320-859-151a95,95 0 0 0-111,98l45,863z";
+
 const Thumbnail = () => (
   <AbsoluteFill style={{ backgroundColor: "#e9dfc8" }}>
     <svg width={1280} height={720}>
@@ -18,6 +21,7 @@ const Thumbnail = () => (
           <path d={PLANE} fill="#cfd3cb" strokeWidth="0.95" />
           <path d={DETAILS} fill="none" strokeWidth="0.45" />
         </g>
+        <path d={LEAF} transform="translate(338 462) rotate(14) scale(0.031)" fill="#b3261e" />
       </g></g>
       <g stroke="#f6efdf" strokeWidth="46" strokeLinecap="round" opacity="0.6"><path d="M470,300L700,235M430,420L700,340M400,540L640,470" /></g>
       <g transform="translate(655 170) rotate(-28)">
