@@ -3,13 +3,13 @@ import { SceneVideo, SceneVideoProps } from "./components/SceneVideo.tsx";
 import { validateScenes, type ScenesFile } from "./lib/scenes-schema.ts";
 import { totalFrames } from "./lib/timing.ts";
 import { FPS, LANDSCAPE, PORTRAIT } from "./lib/video-config.ts";
-import { placeholderTheme } from "./themes/theme.ts";
-// The video being worked on. Change this import to switch videos.
-import scenes from "../videos/_example/scenes.json";
+// The video being worked on. Change these two imports to switch videos.
+import scenes from "../videos/avro-arrow/scenes.json";
+import { draftingTable } from "../videos/avro-arrow/theme.ts";
 
 const defaultProps: SceneVideoProps = {
   scenesFile: scenes as ScenesFile,
-  theme: placeholderTheme,
+  theme: draftingTable,
 };
 
 // Runs before every preview/render: a bad scenes.json stops here with a

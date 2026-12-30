@@ -11,7 +11,7 @@
 - [x] Thumbnail draft made
 - [x] Voice generated (3:53)
 - [x] Shot list drafted
-- [ ] Shot list approved
+- [x] Shot list approved
 - [ ] Words timed exactly
-- [ ] Scenes built, stills approved
+- [ ] Scenes built, stills approved (section 1 of 9 built, waiting for Jordan's OK)
 - [ ] Exported, edited in Resolve, posted

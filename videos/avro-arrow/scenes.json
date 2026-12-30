@@ -1,0 +1,28 @@
+{
+  "scenes": [
+    {
+      "id": "1-price-tag",
+      "component": "DraftingTable",
+      "start": 0,
+      "end": 28,
+      "props": {
+        "drawAt": 0.3,
+        "measureAt": 8.3,
+        "card": {
+          "at": 4.3,
+          "title": "CF-105 ARROW",
+          "rows": [
+            { "at": 11.9, "label": "Spent by Canada", "note": "more than", "countTo": 300000000 },
+            { "at": 5.9, "label": "Sold for scrap, per pound", "loss": "6.5¢" }
+          ]
+        },
+        "closeUp": { "from": 18.9, "to": 24.2 },
+        "eraseAt": [21.1, 22.35, 23.35],
+        "questions": [
+          { "at": 24.6, "text": "Who paid for it?" },
+          { "at": 25.8, "text": "Who gave the order?" }
+        ]
+      }
+    }
+  ]
+}

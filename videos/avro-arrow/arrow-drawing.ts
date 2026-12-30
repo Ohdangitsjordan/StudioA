@@ -3,6 +3,8 @@ const HALF: [number, number][] = [
   [0, 0], [1, 5], [2.1, 11], [2.7, 18], [4.9, 21], [5.3, 27], [13, 41.5],
   [12.6, 43], [25, 64], [25, 68], [5.2, 64.5], [5, 71], [3.8, 73.5], [0.7, 73.5], [0, 77],
 ];
+// One side only, nose to tail, so both sides can draw themselves at once.
+export const HALF_PLANE = `M${HALF.map((p) => p.join(",")).join("L")}`;
 const outline = [...HALF, ...HALF.slice(1, -1).reverse().map(([x, y]) => [-x, y])];
 export const PLANE = `M${outline.map((p) => p.join(",")).join("L")}Z`;
 export const DETAILS = [

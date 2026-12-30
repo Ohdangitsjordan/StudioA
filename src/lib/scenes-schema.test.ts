@@ -23,6 +23,59 @@ describe("validateScenes", () => {
     expect(validateScenes(file).scenes).toHaveLength(2);
   });
 
+  describe("DraftingTable", () => {
+    const desk = (props: object) =>
+      fileWith({
+        id: "desk",
+        component: "DraftingTable",
+        start: 0,
+        end: 28,
+        props: {
+          drawAt: 0.3,
+          measureAt: 8,
+          card: {
+            at: 4,
+            title: "CF-105 ARROW",
+            rows: [
+              { at: 12, label: "Spent", countTo: 300000000 },
+              { at: 6, label: "Sold for", loss: "6.5¢" },
+            ],
+          },
+          closeUp: { from: 17, to: 24 },
+          eraseAt: [21, 22, 23],
+          questions: [{ at: 25, text: "Who paid for it?" }],
+          ...props,
+        },
+      });
+
+    it("accepts a full scene", () => {
+      expect(validateScenes(desk({})).scenes).toHaveLength(1);
+    });
+
+    it("needs exactly three eraser wipes, one per drawn stroke", () => {
+      expect(() => validateScenes(desk({ eraseAt: [21, 22] }))).toThrow(/eraseAt/);
+    });
+
+    it("rejects a close-up at 0 seconds, which can't be drawn", () => {
+      expect(() => validateScenes(desk({ closeUp: { from: 0, to: 5 } }))).toThrow(/closeUp\.from/);
+    });
+
+    it("rejects eraser wipes that are out of order", () => {
+      expect(() => validateScenes(desk({ eraseAt: [22, 21, 23] }))).toThrow(/eraseAt.*order/);
+    });
+
+    it("rejects anything timed after the scene has ended", () => {
+      const late = desk({ questions: [{ at: 99, text: "Who paid for it?" }] });
+      expect(() => validateScenes(late)).toThrow(/questions\[0\]\.at.*28s/);
+    });
+
+    it("rejects a close-up that ends before it starts", () => {
+      expect(() => validateScenes(desk({ closeUp: { from: 24, to: 17 } }))).toThrow(
+        /closeUp\.to.*after/,
+      );
+    });
+  });
+
   it("rejects an empty scene list", () => {
     expect(() => validateScenes(fileWith())).toThrow(/scenes/);
   });

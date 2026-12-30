@@ -1,6 +1,6 @@
 # Avro Arrow: shot list
 
-**Status: DRAFT. Not approved. No scenes until it is.**
+**Status: APPROVED by Jordan (2026-12-29).** Section 1 is built, with its times matched to the recording.
 
 Times are minutes:seconds from Michael's read (3:53). Times inside a line are estimates and
 get locked to exact words later. Something new appears about every 5 seconds.
@@ -9,11 +9,11 @@ Colors, fonts and movement come from style-brief.md. **Red only ever means loss.
 ## 1. The price tag | Drafting table | 0:00-0:27
 | Shot | Time | On screen | How it moves | Text |
 |---|---|---|---|---|
-| 1A | 0:00-0:07 | Blank paper with a faint grid. Arrow from above, left of centre. | Pencil line draws the outline nose to tail in 3s, then details. Slow push in. | none |
-| 1B | 0:07-0:10 | Price card, right side. | Slides in, tilts slightly, settles. On "six and a half cents" the number stamps in red. | "Sold for scrap, per pound" / **6.5¢** |
-| 1C | 0:10-0:16 | Same card, upper half. | Numbers roll up fast and stop on "three hundred million". | "Spent by Canada" / **more than $300,000,000** |
-| 1D | 0:16-0:22 | Close on the right wing. | Eraser wipes in time with "The planes. The tools. Even the drawings." Crumbs scatter. | none |
-| 1E | 0:22-0:28 | Pull back: half the plane is gone. | Two questions write themselves in pencil. | "Who paid for it?" / "Who gave the order?" |
+| 1A | 0:00-0:04 | Blank paper with a faint grid. Arrow from above, left of centre. | Pencil line draws the outline nose to tail in 3s, then details. Slow push in. | none |
+| 1B | 0:04-0:12 | Price card, right side. | Slides in, tilts slightly, settles. On "six and a half cents" the number stamps in red. Size lines draw at 0:08. | "Sold for scrap, per pound" / **6.5¢** |
+| 1C | 0:12-0:19 | Same card, upper half. | Numbers roll up fast and stop on "three hundred million". | "Spent by Canada" / **more than $300,000,000** |
+| 1D | 0:19-0:24 | Close on the right wing. | Eraser wipes in time with "The planes. The tools. Even the drawings." Crumbs scatter. | none |
+| 1E | 0:24-0:28 | Pull back: half the plane is gone. | Two questions write themselves in pencil. | "Who paid for it?" / "Who gave the order?" |
 
 ## 2. The threat | 1950s print | 0:28-0:53
 | Shot | Time | On screen | How it moves | Text |
