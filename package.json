@@ -34,6 +34,7 @@
     "validate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/validate-scenes.ts",
     "backup": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/backup-media.ps1",
     "postinstall": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/setup-skills.ts",
+    "clips": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/export-clips.ts",
     "voice": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/make-voice.ts"
   },
   "allowScripts": {

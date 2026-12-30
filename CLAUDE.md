@@ -19,6 +19,7 @@ Master plan and decisions: `CLAUDE-CODE-BRIEF.md` (re-read after /clear).
 - `npm.cmd test`: schema + timing tests (Vitest)
 - `npm.cmd run validate -- <slug>`: check a video's scenes.json
 - `npm.cmd run voice -- <slug>`: read script.md aloud (free AI voice); only redoes changed lines
+- `npm.cmd run clips -- <slug> [section]`: export silent clips for Resolve to `out/<slug>-clips/` (full render: only when asked)
 - `npm.cmd run lint`: ESLint + type check
 - `npx.cmd remotion still Main out/<name>.png --frame=<n>`: render one frame (use `Short` for vertical)
 - `npm.cmd run backup`: copy videos/ and out/ to OneDrive\Studio-A-media
