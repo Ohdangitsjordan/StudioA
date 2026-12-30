@@ -13,5 +13,7 @@
 - [x] Shot list drafted
 - [x] Shot list approved
 - [ ] Words timed exactly
-- [ ] Scenes built, stills approved (all 9 sections built; Jordan said yes to exporting)
-- [ ] Exported, edited in Resolve, posted
+- [x] Scenes built, stills approved
+- [x] Clips exported (out/avro-arrow-clips, redo one with: npm.cmd run clips -- avro-arrow <section>)
+- [ ] Vertical shorts cut
+- [ ] Edited in Resolve, posted
