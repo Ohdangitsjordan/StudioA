@@ -1,5 +1,4 @@
-// The Avro Arrow looks from style-brief.md. Only the drafting table so far;
-// the 1950s print and control room arrive with their first sections.
+// The three Avro Arrow looks from style-brief.md.
 import { loadWebFont } from "../../src/lib/fonts.ts";
 import type { Theme } from "../../src/themes/theme.ts";
 
@@ -30,4 +29,37 @@ export const draftingTable: Theme = {
     drawSeconds: 3,
     cameraSeconds: 1.4,
   },
+};
+
+// muted is the teal, accent is the mustard.
+export const fiftiesPrint: Theme = {
+  ...draftingTable,
+  colors: {
+    ...draftingTable.colors,
+    background: "#f1e6cc",
+    text: "#17394a",
+    muted: "#2f7f86",
+    accent: "#d9a441",
+    card: "#f8f1de",
+    loss: "#b3261e",
+    shadow: "#6d5c3d",
+  },
+  // Overshoots slightly, so paper shapes snap into place.
+  motion: { ...draftingTable.motion, enterSeconds: 0.6, enterEasing: [0.3, 1.3, 0.5, 1] },
+};
+
+// muted is the dark green, loss a brighter red that shows on black.
+export const controlRoom: Theme = {
+  ...draftingTable,
+  colors: {
+    ...draftingTable.colors,
+    background: "#07110f",
+    text: "#7be0b0",
+    muted: "#12382d",
+    accent: "#7be0b0",
+    card: "#0c2019",
+    loss: "#ff6a4d",
+    shadow: "#000000",
+  },
+  motion: { ...draftingTable.motion, enterSeconds: 0.7 },
 };

@@ -1,6 +1,6 @@
 # Avro Arrow: shot list
 
-**Status: APPROVED by Jordan (2026-12-29).** Section 1 is built, with its times matched to the recording.
+**Status: APPROVED by Jordan (2026-12-29).** All sections are built, with cue times matched to the recording (exact times: scenes.json).
 
 Times are minutes:seconds from Michael's read (3:53). Times inside a line are estimates and
 get locked to exact words later. Something new appears about every 5 seconds.
@@ -56,7 +56,7 @@ Colors, fonts and movement come from style-brief.md. **Red only ever means loss.
 ## 7. The order | Drafting table | 2:27-3:04
 | Shot | Time | On screen | How it moves | Text |
 |---|---|---|---|---|
-| 7A | 2:27-2:38 | A typed memo on dark-edged paper. | Slides in, camera leans closer. Pencil underlines the phrase on "reduce it to scrap". | "26 March 1959" / "To: G. Pearkes" / "reduce it to scrap" |
+| 7A | 2:27-2:38 | A typed memo on dark-edged paper. | Slides in, camera leans closer. Pencil underlines the phrase on "reduce it to scrap". | "March 1959" (the exact day has only one source) / "To: George Pearkes, Minister" / "reduce it to scrap" |
 | 7B | 2:38-2:45 | A row of blank signature lines. | A pencil line runs to "Pearkes" and stops. The other names smudge away. | "Pearkes" / "?" "?" "?" |
 | 7C | 2:45-2:53 | The full Arrow drawing. | Eraser finishes the job, then cut lines slice what is left. The 6.5¢ card drops on top. | **6.5¢** |
 | 7D | 2:53-3:04 | One rolled drawing on an empty desk. | Rolls itself up, drops into a drawer, drawer shuts. Darker for a second, then a warm light. | "Ken Barnes, draftsman" |

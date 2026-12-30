@@ -13,5 +13,5 @@
 - [x] Shot list drafted
 - [x] Shot list approved
 - [ ] Words timed exactly
-- [ ] Scenes built, stills approved (section 1 of 9 built, waiting for Jordan's OK)
+- [ ] Scenes built, stills approved (all 9 sections built; section 1 approved, 2-9 waiting for Jordan's OK)
 - [ ] Exported, edited in Resolve, posted

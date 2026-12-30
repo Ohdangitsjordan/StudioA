@@ -76,6 +76,33 @@ describe("validateScenes", () => {
     });
   });
 
+  describe("scenes with cues and text", () => {
+    const calendar = (props: object) =>
+      fileWith({
+        id: "date",
+        component: "Calendar",
+        start: 100,
+        end: 104,
+        props: { cues: { flip: 0.3, stop: 2 }, text: { month: "FEBRUARY 1959" }, ...props },
+      });
+
+    it("accepts a full scene", () => {
+      expect(validateScenes(calendar({})).scenes).toHaveLength(1);
+    });
+    it("rejects a missing cue", () => {
+      expect(() => validateScenes(calendar({ cues: { flip: 0.3 } }))).toThrow(/cues\.stop/);
+    });
+    it("rejects a cue the scene doesn't have (catches typos)", () => {
+      expect(() => validateScenes(calendar({ cues: { flip: 0, stop: 2, stpo: 3 } }))).toThrow(/stpo/);
+    });
+    it("rejects cues that are out of order or at the same time", () => {
+      expect(() => validateScenes(calendar({ cues: { flip: 2, stop: 2 } }))).toThrow(/cues\.stop.*after "flip"/);
+    });
+    it("rejects a cue after the scene has ended", () => {
+      expect(() => validateScenes(calendar({ cues: { flip: 0.3, stop: 102 } }))).toThrow(/cues\.stop.*4s/);
+    });
+  });
+
   it("rejects an empty scene list", () => {
     expect(() => validateScenes(fileWith())).toThrow(/scenes/);
   });

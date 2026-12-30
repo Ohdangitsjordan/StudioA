@@ -5,11 +5,11 @@ import { totalFrames } from "./lib/timing.ts";
 import { FPS, LANDSCAPE, PORTRAIT } from "./lib/video-config.ts";
 // The video being worked on. Change these two imports to switch videos.
 import scenes from "../videos/avro-arrow/scenes.json";
-import { draftingTable } from "../videos/avro-arrow/theme.ts";
+import { controlRoom, draftingTable, fiftiesPrint } from "../videos/avro-arrow/theme.ts";
 
 const defaultProps: SceneVideoProps = {
   scenesFile: scenes as ScenesFile,
-  theme: draftingTable,
+  themes: { draftingTable, fiftiesPrint, controlRoom },
 };
 
 // Runs before every preview/render: a bad scenes.json stops here with a

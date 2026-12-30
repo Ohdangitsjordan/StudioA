@@ -63,6 +63,28 @@ const timing = {
   end: z.number().min(0), // seconds
 };
 
+// A scene drawn for one shot: named times (seconds from the scene's start) and
+// the words it shows. Every listed name is required, and no others are allowed.
+// Cues must happen in the order they are listed.
+const cuedScene = <const N extends string, const C extends string, const T extends string>(
+  component: N,
+  cues: readonly C[],
+  text: readonly T[],
+) =>
+  z.strictObject({
+    ...timing,
+    component: z.literal(component),
+    props: z.strictObject({
+      cues: z.record(z.enum(cues), at).superRefine((times: Record<string, number>, ctx) => {
+        cues.forEach((name, i) => {
+          if (i === 0 || times[name] > times[cues[i - 1]]) return;
+          ctx.addIssue({ code: "custom", path: [name], message: `must be after "${cues[i - 1]}"` });
+        });
+      }),
+      text: z.record(z.enum(text), z.string().min(1)),
+    }),
+  });
+
 const sceneSchema = z
   .discriminatedUnion(
     "component",
@@ -77,6 +99,32 @@ const sceneSchema = z
         component: z.literal("DraftingTable"),
         props: draftingTableProps,
       }),
+      // 1950s print
+      cuedScene("PolarMap", ["turn", "era", "names", "routes", "bombers"], ["era", "from", "over", "to"]),
+      cuedScene("Factory", ["rise", "sign", "workers"], ["name", "place"]),
+      cuedScene("SameDay", ["plane", "date", "sputnik", "sameDate"], ["date"]),
+      cuedScene("MissileArc", ["launch", "fall", "jet"], ["target"]),
+      cuedScene("Calendar", ["flip", "stop"], ["month"]),
+      cuedScene("Cancelled", ["stand", "tear"], ["stamp"]),
+      cuedScene("JobsLost", ["speaker", "jobs", "vanish", "stop"], ["name", "place", "jobs"]),
+      // Control room
+      cuedScene("RadarPlane", ["reveal", "name", "engines", "crew", "wing"], ["name", "engines", "crew", "wing"]),
+      cuedScene("FirstFlight", ["date", "lift", "gear"], ["title", "date"]),
+      cuedScene("SpeedDial", ["climb", "label"], ["speed"]),
+      cuedScene("Engine", ["slide", "light"], ["name", "status"]),
+      cuedScene("RadarSwap", ["fade", "missile", "jet"], ["plane", "missile", "jet", "seller"]),
+      cuedScene("MoonPath", ["path", "people", "first", "second"], ["people", "firstName", "firstJob", "secondName", "secondJob"]),
+      // Drafting table
+      cuedScene("PriceRise", ["card", "label", "first", "cross", "second"], ["title", "label", "first", "second"]),
+      cuedScene("OrderForm", ["search", "zero", "bill"], ["title", "zeroLabel", "zero", "billLabel", "bill"]),
+      cuedScene("Balance", ["draw", "left", "right"], ["left", "right"]),
+      cuedScene("Memo", ["slide", "to", "underline"], ["date", "to", "phrase", "note"]),
+      cuedScene("Signatures", ["trace", "deny"], ["name"]),
+      cuedScene("CutUp", ["erase", "cut", "price"], ["label", "price"]),
+      cuedScene("HiddenDrawing", ["roll", "name", "drop", "shut", "light"], ["name"]),
+      cuedScene("FinalBill", ["card", "paid"], ["title", "spentLabel", "spent", "soldLabel", "sold", "paidLabel", "paid"]),
+      cuedScene("Saucer", ["curve", "date", "close", "hover", "card", "paid"], ["date", "paid"]),
+      cuedScene("SourceCard", ["card"], ["title", "one", "two", "three", "four", "more"]),
     ],
     {
       error: (issue) =>
@@ -101,16 +149,20 @@ const sceneSchema = z
         message: `scene is shorter than one frame at ${FPS}fps`,
       });
     }
-    if (scene.component === "DraftingTable") {
-      const length = scene.end - scene.start;
-      for (const [time, path] of draftingTableTimes(scene.props)) {
-        if (time < length) continue;
-        ctx.addIssue({
-          code: "custom",
-          path: ["props", ...path],
-          message: `${time}s is after the scene ends (it lasts ${length}s). Times count from the scene's start.`,
-        });
-      }
+    const times: [number, (string | number)[]][] =
+      scene.component === "DraftingTable"
+        ? draftingTableTimes(scene.props)
+        : "cues" in scene.props
+          ? Object.entries(scene.props.cues).map(([name, time]) => [time, ["cues", name]])
+          : [];
+    const length = Number((scene.end - scene.start).toFixed(3));
+    for (const [time, path] of times) {
+      if (time < length) continue;
+      ctx.addIssue({
+        code: "custom",
+        path: ["props", ...path],
+        message: `${time}s is after the scene ends (it lasts ${length}s). Times count from the scene's start.`,
+      });
     }
   });
 
@@ -140,6 +192,8 @@ const scenesFileSchema = z
   });
 
 export type Scene = z.infer<typeof sceneSchema>;
+// What one component receives, e.g. SceneProps<"Calendar">.
+export type SceneProps<N extends Scene["component"]> = Extract<Scene, { component: N }>["props"];
 export type ScenesFile = z.infer<typeof scenesFileSchema>;
 
 const formatPath = (path: PropertyKey[]) =>

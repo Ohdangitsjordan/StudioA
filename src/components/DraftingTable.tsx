@@ -3,36 +3,19 @@ import { z } from "zod";
 import { AbsoluteFill, Easing, interpolate, random, useCurrentFrame, useVideoConfig } from "remotion";
 import { DETAILS, HALF_PLANE } from "../../videos/avro-arrow/arrow-drawing.ts";
 import { draftingTableProps } from "../lib/scenes-schema.ts";
+import { pointAlong, toPath, type Point } from "../lib/strokes.ts";
 import type { Theme } from "../themes/theme.ts";
 import { useLayout } from "./useLayout.ts";
 
 type Props = z.infer<typeof draftingTableProps> & { theme: Theme };
-type Point = [number, number];
 
 // The three eraser strokes, in feet on the plane drawing: rear of the right
 // wing, front of the wing, then up the body to the nose.
-const WIPES: Point[][] = [
+export const WIPES: Point[][] = [
   [[4, 77], [2, 72], [28, 68], [3, 63], [25, 60]],
   [[24, 56], [2, 55], [19, 49], [2, 47], [14, 41]],
   [[14, 41], [2, 37], [12, 32], [2, 31], [8, 26], [2, 23], [6, 18], [2, 14], [4, 6], [2, 0]],
 ];
-const toPath = (points: Point[]) => `M${points.map((p) => p.join(",")).join("L")}`;
-
-// The point a given share (0 to 1) of the way along a stroke.
-const pointAlong = (points: Point[], share: number): Point => {
-  const lengths = points.slice(1).map(([x, y], i) => Math.hypot(x - points[i][0], y - points[i][1]));
-  let left = share * lengths.reduce((a, b) => a + b, 0);
-  for (let i = 0; i < lengths.length; i++) {
-    if (left <= lengths[i]) {
-      const t = left / lengths[i];
-      const [[x1, y1], [x2, y2]] = [points[i], points[i + 1]];
-      return [x1 + (x2 - x1) * t, y1 + (y2 - y1) * t];
-    }
-    left -= lengths[i];
-  }
-  return points[points.length - 1];
-};
-
 export const DraftingTable: React.FC<Props> = ({ drawAt, measureAt, card, closeUp, eraseAt, questions, theme }) => {
   const { fps, width, height } = useVideoConfig();
   const { isPortrait } = useLayout();

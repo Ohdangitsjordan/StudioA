@@ -23,6 +23,268 @@
           { "at": 25.8, "text": "Who gave the order?" }
         ]
       }
+    },
+    {
+      "id": "2-map",
+      "component": "PolarMap",
+      "start": 28,
+      "end": 44.4,
+      "props": {
+        "cues": { "turn": 0.4, "era": 4.9, "names": 6.7, "routes": 7.3, "bombers": 12.3 },
+        "text": { "era": "1950s", "from": "SOVIET UNION", "over": "CANADA", "to": "UNITED STATES" }
+      }
+    },
+    {
+      "id": "2-factory",
+      "component": "Factory",
+      "start": 44.4,
+      "end": 54,
+      "props": {
+        "cues": { "rise": 0.3, "sign": 1.8, "workers": 6.4 },
+        "text": { "name": "AVRO CANADA", "place": "MALTON, ONTARIO" }
+      }
+    },
+    {
+      "id": "3-radar-plane",
+      "component": "RadarPlane",
+      "start": 54,
+      "end": 64,
+      "props": {
+        "cues": { "reveal": 0.5, "name": 2.4, "engines": 4.3, "crew": 5, "wing": 6.1 },
+        "text": { "name": "CF-105", "engines": "2 ENGINES", "crew": "2 CREW", "wing": "50 FT WING" }
+      }
+    },
+    {
+      "id": "3-first-flight",
+      "component": "FirstFlight",
+      "start": 64,
+      "end": 69.2,
+      "props": {
+        "cues": { "date": 0.5, "lift": 3.2, "gear": 4 },
+        "text": { "title": "FIRST FLIGHT", "date": "25 MARCH 1958" }
+      }
+    },
+    {
+      "id": "3-speed",
+      "component": "SpeedDial",
+      "start": 69.2,
+      "end": 75.8,
+      "props": {
+        "cues": { "climb": 1.2, "label": 3.4 },
+        "text": { "speed": "MACH 1.9" }
+      }
+    },
+    {
+      "id": "3-engine",
+      "component": "Engine",
+      "start": 75.8,
+      "end": 81.8,
+      "props": {
+        "cues": { "slide": 2, "light": 3.5 },
+        "text": { "name": "CANADIAN-BUILT ENGINE", "status": "ALMOST READY" }
+      }
+    },
+    {
+      "id": "4-same-day",
+      "component": "SameDay",
+      "start": 81.8,
+      "end": 91.7,
+      "props": {
+        "cues": { "plane": 0.3, "date": 2.8, "sputnik": 5.9, "sameDate": 7 },
+        "text": { "date": "4 OCTOBER 1957" }
+      }
+    },
+    {
+      "id": "4-missile",
+      "component": "MissileArc",
+      "start": 91.7,
+      "end": 99.4,
+      "props": {
+        "cues": { "launch": 0.1, "fall": 2, "jet": 4 },
+        "text": { "target": "CANADA" }
+      }
+    },
+    {
+      "id": "5-price",
+      "component": "PriceRise",
+      "start": 99.4,
+      "end": 108,
+      "props": {
+        "cues": { "card": 0.5, "label": 3.4, "first": 5.5, "cross": 6.8, "second": 7.3 },
+        "text": {
+          "title": "CF-105 ARROW",
+          "label": "Per plane, by one count",
+          "first": "about $2 million",
+          "second": "about $3.5 million"
+        }
+      }
+    },
+    {
+      "id": "5-orders",
+      "component": "OrderForm",
+      "start": 108,
+      "end": 113.5,
+      "props": {
+        "cues": { "search": 0.6, "zero": 1.9, "bill": 3 },
+        "text": {
+          "title": "ORDERS FROM ABROAD",
+          "zeroLabel": "Foreign buyers:",
+          "zero": "0",
+          "billLabel": "Bill to:",
+          "bill": "Canada"
+        }
+      }
+    },
+    {
+      "id": "5-why",
+      "component": "Balance",
+      "start": 113.5,
+      "end": 125.2,
+      "props": {
+        "cues": { "draw": 0.4, "left": 4, "right": 6.3 },
+        "text": { "left": "COST", "right": "THREAT" }
+      }
+    },
+    {
+      "id": "6-calendar",
+      "component": "Calendar",
+      "start": 125.2,
+      "end": 129.5,
+      "props": {
+        "cues": { "flip": 0.8, "stop": 2.4 },
+        "text": { "month": "FEBRUARY 1959" }
+      }
+    },
+    {
+      "id": "6-cancelled",
+      "component": "Cancelled",
+      "start": 129.5,
+      "end": 133.9,
+      "props": {
+        "cues": { "stand": 1.2, "tear": 2.9 },
+        "text": { "stamp": "CANCELLED" }
+      }
+    },
+    {
+      "id": "6-jobs",
+      "component": "JobsLost",
+      "start": 133.9,
+      "end": 146.2,
+      "props": {
+        "cues": { "speaker": 2, "jobs": 4.5, "vanish": 6, "stop": 10 },
+        "text": { "name": "AVRO CANADA", "place": "MALTON, ONTARIO", "jobs": "about 14,000 jobs" }
+      }
+    },
+    {
+      "id": "7-memo",
+      "component": "Memo",
+      "start": 146.2,
+      "end": 158.4,
+      "props": {
+        "cues": { "slide": 0.9, "to": 7.3, "underline": 10 },
+        "text": { "date": "March 1959", "to": "To: George Pearkes, Minister", "phrase": "reduce it to scrap", "note": "Recreation" }
+      }
+    },
+    {
+      "id": "7-signatures",
+      "component": "Signatures",
+      "start": 158.4,
+      "end": 163.9,
+      "props": {
+        "cues": { "trace": 0.5, "deny": 2.8 },
+        "text": { "name": "Pearkes" }
+      }
+    },
+    {
+      "id": "7-cut-up",
+      "component": "CutUp",
+      "start": 163.9,
+      "end": 173,
+      "props": {
+        "cues": { "erase": 0.8, "cut": 5.8, "price": 7.1 },
+        "text": { "label": "Sold for scrap, per pound", "price": "6.5¢" }
+      }
+    },
+    {
+      "id": "7-hidden",
+      "component": "HiddenDrawing",
+      "start": 173,
+      "end": 184.4,
+      "props": {
+        "cues": { "roll": 2.4, "name": 3.4, "drop": 5.6, "shut": 7, "light": 8.6 },
+        "text": { "name": "Ken Barnes, draftsman" }
+      }
+    },
+    {
+      "id": "8-radar-swap",
+      "component": "RadarSwap",
+      "start": 184.4,
+      "end": 193.1,
+      "props": {
+        "cues": { "fade": 0.9, "missile": 5.2, "jet": 7 },
+        "text": { "plane": "CF-105", "missile": "BOMARC", "jet": "VOODOO", "seller": "MADE IN USA" }
+      }
+    },
+    {
+      "id": "8-moon",
+      "component": "MoonPath",
+      "start": 193.1,
+      "end": 210.4,
+      "props": {
+        "cues": { "path": 0.7, "people": 2.5, "first": 7.7, "second": 12.2 },
+        "text": {
+          "people": "25+ ENGINEERS",
+          "firstName": "Jim Chamberlin",
+          "firstJob": "Project Gemini",
+          "secondName": "Owen Maynard",
+          "secondJob": "lunar lander"
+        }
+      }
+    },
+    {
+      "id": "9-bill",
+      "component": "FinalBill",
+      "start": 210.4,
+      "end": 216.4,
+      "props": {
+        "cues": { "card": 0, "paid": 0.9 },
+        "text": {
+          "title": "CF-105 ARROW",
+          "spentLabel": "Spent by Canada, more than",
+          "spent": "$300,000,000",
+          "soldLabel": "Sold for scrap, per pound",
+          "sold": "6.5¢",
+          "paidLabel": "Paid by:",
+          "paid": "Canada"
+        }
+      }
+    },
+    {
+      "id": "9-saucer",
+      "component": "Saucer",
+      "start": 216.4,
+      "end": 233.2,
+      "props": {
+        "cues": { "curve": 0.6, "date": 3.2, "close": 7, "hover": 8.6, "card": 11.4, "paid": 12.6 },
+        "text": { "date": "May 1959", "paid": "Paid by: ..." }
+      }
+    },
+    {
+      "id": "9-sources",
+      "component": "SourceCard",
+      "start": 233.2,
+      "end": 238,
+      "props": {
+        "cues": { "card": 0 },
+        "text": {
+          "title": "Sources",
+          "one": "Legion Magazine",
+          "two": "Library and Archives Canada",
+          "three": "The Canadian Encyclopedia",
+          "four": "Discover Magazine",
+          "more": "Full list in the description"
+        }
+      }
     }
   ]
 }
